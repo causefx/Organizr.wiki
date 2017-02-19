@@ -8,6 +8,7 @@
 
 
 1. Create organizr-auth.conf file in the filter.d folder @ /etc/fail2ban/filter.d 
+
 ### fail2ban filter configuration for Organizr
 
 `[Definition]`
@@ -20,7 +21,7 @@
 * Based on fail2ban filter configuration for nginx
 * Author: rix1337
 
-2. Add Organizr jail config to your jail.local file 
+2. Add Organizr jail config to your jail.local file @ /etc/fail2ban
 
 `[organizr-auth]`
 
