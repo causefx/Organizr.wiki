@@ -30,8 +30,11 @@
 `[organizr-auth]`
 
 `enabled  = true`
+
 `port         = http,https`
+
 `filter        = organizr-auth`
+
 `logpath  = /var/www/html/loginLog.json   #path to Organizr logs`
 
 
