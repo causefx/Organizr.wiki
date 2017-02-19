@@ -1,0 +1,38 @@
+# Fail2Ban Config for Organizr on Ubuntu 16.04
+
+### Prerequisites: 
+* Fail2ban installed and configured.
+
+***
+
+
+1. Create organizr-auth.conf file in the filter.d folder @ /etc/fail2ban/filter.d 
+### fail2ban filter configuration for Organizr
+
+`[Definition]`
+
+`failregex = ","username":"\S+","ip":"<HOST>","auth_type":"bad_auth"}`
+
+`ignoreregex = `
+
+###  DEV NOTES:
+* Based on fail2ban filter configuration for nginx
+* Author: rix1337
+
+2. Add Organizr jail config to your jail.local file 
+
+`[organizr-auth]`
+
+`enabled  = true`
+`port         = http,https`
+`filter        = organizr-auth`
+`logpath  = /var/www/html/loginLog.json   #path to Organizr logs`
+
+3. Restart Fail2Ban
+
+`sudo service fail2ban restart`
+
+***
+Thanks to rix1337 for the fail2ban config:
+* [organizr-auth.conf](https://github.com/rix1337/docker-organizr/blob/master/root/etc/fail2ban/filter.d/organizr-auth.conf)
+* [jail.local](https://github.com/rix1337/docker-organizr/blob/master/root/defaults/jail.local)
