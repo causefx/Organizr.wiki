@@ -1,4 +1,5 @@
 # Fail2Ban Config for Organizr on Ubuntu 16.04
+### Thank you elmerfdz for the write up.
 
 ### Prerequisites: 
 * Fail2ban installed and configured.
