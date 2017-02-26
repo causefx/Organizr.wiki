@@ -14,7 +14,7 @@ You need to install PDO & PDO_SQLITE for php.
 ***
 ### Fatal error: Uncaught exception 'PDOException' with message 'SQLSTATE[HY000] [14] unable to open database file
 You need to have the correction permission for all the files.  Depending on where you saved your .db file, this will determine which directories you need to fix the permissions on.
- * **WINDOWS:** Set you permissions on to `Full Control` for `Everyone `for your directories 
+ * **WINDOWS:** Set your permissions on to `Full Control` for `Everyone `for your directories 
  * **LINUX:** Run `sudo chown -R www-data:www-data /path/to/Organizr`
  * **Synology** 
   1. Open web folder using "File Station"
