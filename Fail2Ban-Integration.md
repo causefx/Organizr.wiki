@@ -26,10 +26,10 @@
 ## Add Organizr jail config to your jail.local file @ /etc/fail2ban
 
     [organizr-auth]
-    enabled  = true
-    port         = http,https
-    filter        = organizr-auth
-    logpath  = /var/www/html/loginLog.json   #path to Organizr logs
+    enabled = true
+    port = http,https
+    filter = organizr-auth
+    logpath = /var/www/html/loginLog.json   #path to Organizr logs
 
 ***
 
