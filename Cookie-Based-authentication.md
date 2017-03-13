@@ -14,3 +14,5 @@ Then insert into each NGINX proxy block:
         add_header X-Frame-Options "SAMEORIGIN";
         proxy_pass http://127.0.0.1:8181;
     }
+
+Once configured, ensure that you logout of Organizr and log back in.
