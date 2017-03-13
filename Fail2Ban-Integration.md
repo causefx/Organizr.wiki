@@ -11,11 +11,9 @@
 
 ### fail2ban filter configuration for Organizr
 
-`[Definition]`
-
-`failregex = ","username":"\S+","ip":"<HOST>","auth_type":"bad_auth"}`
-
-`ignoreregex = `
+    [Definition]
+    failregex = ","username":"\S+","ip":"<HOST>","auth_type":"bad_auth"}
+    ignoreregex =
 
 ###  DEV NOTES:
 * Based on fail2ban filter configuration for nginx
@@ -27,16 +25,11 @@
 
 ## Add Organizr jail config to your jail.local file @ /etc/fail2ban
 
-`[organizr-auth]`
-
-`enabled  = true`
-
-`port         = http,https`
-
-`filter        = organizr-auth`
-
-`logpath  = /var/www/html/loginLog.json   #path to Organizr logs`
-
+    [organizr-auth]
+    enabled  = true
+    port         = http,https
+    filter        = organizr-auth
+    logpath  = /var/www/html/loginLog.json   #path to Organizr logs
 
 ***
 
