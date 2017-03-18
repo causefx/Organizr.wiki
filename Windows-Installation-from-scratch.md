@@ -70,8 +70,9 @@ Install NSSM by following steps 1 & 2 from [here.](https://github.com/causefx/Or
 7. Make a copy  of one of the php.ini-development or php.ini-production files and rename it to php.ini
 8. Open the php.ini file and search for the following and uncomment each:
 * extension_dir = "ext"
-* extension=php_pdo_sqlite.dll
 * extension=php_openssl.dll
+* extension=php_pdo_sqlite.dll
+
 
 **Note:** Organizr requires php_pdo_sqlite.dll & php_openssl.dll extensions
 
