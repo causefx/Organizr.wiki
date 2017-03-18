@@ -85,4 +85,4 @@ Install NSSM by following steps 1 & 2 from [here.](https://github.com/causefx/Or
 
 </br> **OR** </br>
 
-3. If you prefer you can create sub-directory called organizr under c:\nginx\html and past the copied organizr files in that folder. 
+3. If you prefer you can create sub-directory called organizr under c:\nginx\html and paste the copied organizr files in that folder. 
