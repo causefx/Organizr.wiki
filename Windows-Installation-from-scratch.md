@@ -55,7 +55,7 @@
 2. Create a folder called PHP under your Nginx directory e.g. C:\nginx\php and copy the downloaded files to this folder
 
 ## Running PHP as a service
-Install NSSM by following steps 1 & 2 from [here.](https://github.com/elmerfdz/Nginx-Webserver-on-Windows/wiki/Installing-Nginx-&-Running-it-as-a-Service#running-nginx-as-a-service)
+Install NSSM by following steps 1 & 2 from [here.](https://github.com/causefx/Organizr/wiki/Windows-Installation-from-scratch/_edit#step-2-running-nginx-as-a-service)
 1. If you’ve got ‘nssm’ already setup, open command prompt as admin. 
 2. Type in the following cmd without the quotes “nssm install php”
 3. Path = C:\nginx\php\php-cgi.exe
@@ -85,4 +85,3 @@ Install NSSM by following steps 1 & 2 from [here.](https://github.com/elmerfdz/N
 </br> **OR** </br>
 
 3. If you prefer you can create sub-directory called organizr under c:\nginx\html and past the copied organizr files in that folder. 
-4. 
