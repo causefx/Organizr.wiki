@@ -1,0 +1,37 @@
+# Nginx
+## How to create an authorization block
+Place a new location block under your server config like this:
+```
+location /auth-admin {
+                internal;
+                rewrite ^ /auth.php?admin&ban=someone,thisperson;
+}
+```
+
+**Location Block Name [location /auth-admin]** - This can be anything you want.  Define to something that makes sense for you.  We will be calling this later in our reverse proxy blocks.
+
+**rewrite code** - The line always has to start with this: `rewrite ^ /auth.php?` after that you can then add either:
+* **admin** - Only allows Admins to access the block/page.
+* **user** - Only allows logged in users to access the block/page.
+
+After that you also have another optional argument you can add which is `ban`, this option allows you to not allow access to certain users.  Make sure to separate each username with a comma and do not include any spaces.  It also must be prefixed by a `&` symbol.
+
+
+You may create as many authorization blocks as you need, one for admins only, i.e. auth-admin.  Only for any logged in users... etc...
+
+***
+
+## How to include the authorization block in a reverse proxy
+All you need to do is include one line per reverse proxy block as the very first line:
+`auth_request /auth-admin;` Where **/auth-admin** is the name of the authorization block you made.
+
+Here is a sample of a Sonarr reverse proxy:
+```
+        location /tv {
+                auth_request /auth-admin;
+                proxy_pass http://usenet.home.lab:8989;
+                proxy_set_header Host $host;
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        }
+```
