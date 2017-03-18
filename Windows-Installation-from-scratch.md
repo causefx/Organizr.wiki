@@ -1,0 +1,88 @@
+# Installing Nginx & Running it as a Service
+
+## Step 1: Installing Nginx
+
+
+
+1. Download Nginx from: http://nginx.org/en/download.html
+2. Install Nginx to your preferred location
+3. Copy the Nginx folder to your preferred location e.g. c:\
+4. If you want to run Nginx as a service then go the 'Running Nginx as a service' section, if not continue.
+5. Go to the location you copied the Nginx folder e.g. c:\nginx
+6. Double click on 'nginx.exe' in c:\nginx , nginx should now be running on your system
+7. To verify, open a browser and type localhost and press enter. If you get "Welcome to nginx!” message then Nginx has been installed successfully. <br> 
+**Note:** you would need to open 'nginx.exe' every time you reboot your system, to avoid this, install Nginx as a service.
+
+## Step 2: Running Nginx as a service
+1. Download NSSM from: https://nssm.cc/download
+2. Copy the nssm.exe from the win32 or win64 folder depending on your system to C:\Windows\System32
+3. Open cmd as admin, navigate to C:\Windows\System32
+4. Type in this command without the quotes “nssm install nginx”
+5. Path = C:\nginx\nginx.exe
+6. Startup directory = C:\nginx
+
+<a href="http://imgur.com/h21f0uB"><img src="http://i.imgur.com/h21f0uB.png" title="source: imgur.com" /></a>
+
+7. Install service
+8. Make sure you run the service as the admin account
+ * Open run and type in services.msc
+ * Search for the nginx service we just installed
+ * Double-click and go to the Log On tab
+ * Select ‘This account:’ and fill in your account details and then press ok.
+ * Right click on the nginx service and restart
+	
+9. Making your Nginx install PHP ready, uncomment the following code from your nginx.conf file (c:\nginx\conf\nginx.conf)
+
+
+```
+        #pass the PHP scripts to FastCGI server listening on 127.0.0.1:9000
+        #
+        location ~ \.php$ {
+            root           html;
+            fastcgi_pass   127.0.0.1:9000;
+            fastcgi_index  index.php;
+            fastcgi_param  SCRIPT_FILENAME  C:/nginx/html$fastcgi_script_name;
+            include        fastcgi_params;
+        }
+```
+10. To verify, open a browser and type localhost and press enter. If you get "Welcome to nginx!” message then Nginx has been installed successfully.
+
+# Installing PHP & Running as a service on Windows
+
+## Installing PHP for Windows
+
+1. Download PHP for Windows from here: http://windows.php.net/download (Non Thread Safe version used in this guide)
+2. Create a folder called PHP under your Nginx directory e.g. C:\nginx\php and copy the downloaded files to this folder
+
+## Running PHP as a service
+Install NSSM by following steps 1 & 2 from [here.](https://github.com/elmerfdz/Nginx-Webserver-on-Windows/wiki/Installing-Nginx-&-Running-it-as-a-Service#running-nginx-as-a-service)
+1. If you’ve got ‘nssm’ already setup, open command prompt as admin. 
+2. Type in the following cmd without the quotes “nssm install php”
+3. Path = C:\nginx\php\php-cgi.exe
+4. Startup directory = C:\nginx\php
+5. Arguments =     -b 127.0.0.1:9000
+6. Install Service
+
+<a href="http://imgur.com/KTKCbDs"><img src="http://i.imgur.com/KTKCbDs.png" title="source: imgur.com" /></a>
+
+7. On the opened cmd prompt type in “nssm start php” (without the quotes) to start the PHP service.
+8. If the installed PHP service doesn’t start, then try manually running the ‘php-cgi.exe’ file in C:\nginx\php\  , If you get a missing ‘VCRUNTIME’ related error then follow the solution on this link: http://stackoverflow.com/questions/30811668/php-7-missing-vcruntime140-dll
+7. Make a copy  of one of the php.ini-development or php.ini-production files and rename it to php.ini
+8. Open the php.ini file and search for the following and uncomment each:
+* extension_dir = "ext"
+* extension=php_pdo_sqlite.dll
+* extension=php_openssl.dll
+
+**Note:** Organizr requires php_pdo_sqlite.dll & php_openssl.dll extensions
+
+# Installing Organizr
+
+1. Make sure you have setup Niginx and PHP
+2. Make sure you have enabled php_pdo_sqlite.dll & php_openssl.dll PHP extensions.
+2. [Download](https://github.com/causefx/Organizr/releases) the latest release of Organizr.
+3. Open the downloaded organizr zip file and copy all files and paste them in the web root folder c:\nginx\html\ 
+
+</br> **OR** </br>
+
+3. If you prefer you can create sub-directory called organizr under c:\nginx\html and past the copied organizr files in that folder. 
+4. 
