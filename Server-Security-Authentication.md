@@ -1,4 +1,7 @@
-# Nginx
+# NGINX
+This guide assumes that you have Organizr already running under NGINX.
+
+Server Authentication will allow you to secure any/all location blocks, only allowing authenticated Organizr users or administrators access.
 ## How to create an authorization block
 Place a new location block under your server config like this:
 ```
@@ -25,13 +28,24 @@ You may create as many authorization blocks as you need, one for admins only, i.
 All you need to do is include one line per reverse proxy block as the very first line:
 `auth_request /auth-admin;` Where **/auth-admin** is the name of the authorization block you made.
 
-Here is a sample of a Sonarr reverse proxy:
+Here is a sample of a reverse proxy:
 ```
-        location /tv {
+        location /[SERVICE] {
                 auth_request /auth-admin;
-                proxy_pass http://usenet.home.lab:8989;
+                proxy_pass http://[IP]:[PORT];
+                add_header X-Frame-Options "SAMEORIGIN";
                 proxy_set_header Host $host;
                 proxy_set_header X-Real-IP $remote_addr;
                 proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         }
+```
+
+***
+## Redirection to login page
+If you wish to redirect to the login page if authentication fails or hasn't commenced, set this in your mail server block:
+```
+error_page 401 = @error401;
+location @error401 {
+    return 302 /;
+}
 ```
