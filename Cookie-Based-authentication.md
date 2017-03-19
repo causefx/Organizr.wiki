@@ -1,4 +1,4 @@
-##NGINX
+# NGINX
 
 This guide assumes that you have Organizr previously running under NGINX and you're using reverse proxy with your services. 
 
