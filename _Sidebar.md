@@ -4,5 +4,5 @@
 
 [Fail2Ban](https://github.com/causefx/Organizr/wiki/Fail2Ban-Integration)
 
-[Usage](https://github.com/causefx/Organizr/wiki/Fail2Ban-Integration)
+[Usage](https://github.com/causefx/Organizr/wiki/Using-Organizr)
 
