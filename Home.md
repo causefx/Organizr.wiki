@@ -6,6 +6,7 @@
  * PDO
  * PDO_SQLITE
  * FOPEN
+ * SimpleXML
  * ZIP
  * OPENSSL
  * MAIL [Used for resetting passwords]
