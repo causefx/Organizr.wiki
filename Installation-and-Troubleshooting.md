@@ -4,6 +4,7 @@
 ### Windows Installation 
 
 [See Normal Instructions](https://github.com/causefx/Organizr/wiki/Windows-Installation:--Nginx-%7C-PHP-%7C-Organizr)
+
 [See Advanced Instructions](https://github.com/causefx/Organizr/wiki/Windows-Installation---Advanced)
 
 ***
@@ -15,5 +16,9 @@
 [See Instructions](https://github.com/causefx/Organizr/wiki/Linux-Installation)
 
 ***
+### NAS Installation  
+[See Instructions](https://github.com/causefx/Organizr/wiki/NAS-Installation)
+
+***
 ### Installation Troubleshooting 
-[See Instructions](https://github.com/causefx/Organizr/wiki/Linux-Installation)
+[See Instructions](https://github.com/causefx/Organizr/wiki/Installation-Troubleshooting)
