@@ -1,4 +1,4 @@
-# Troubleshooting
+# Installation Troubleshooting
 ## Requirement Checker
 Before proceeding, you can open up `check.php` in your browser to see where the problem may be.
 
