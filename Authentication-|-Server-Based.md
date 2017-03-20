@@ -42,5 +42,5 @@ Here is a sample of a reverse proxy:
 
 ***
 ## Custom Error Pages
-Set anywhere in your NGINX config:
+Set anywhere in your NGINX config:  
 `error_page 400 401 402 403 404 /error.php?error=$status;`
