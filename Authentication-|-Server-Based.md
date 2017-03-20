@@ -41,11 +41,5 @@ Here is a sample of a reverse proxy:
 ```
 
 ***
-## Redirection to login page
-If you wish to redirect to the login page if authentication fails or hasn't commenced, set this in your mail server block:
-```
-error_page 401 = @error401;
-location @error401 {
-    return 302 /;
-}
-```
+## Custom Error Pages
+Set anywhere in your NGINX config: `error_page 400 401 402 403 404 /error.php?error=$status;`
