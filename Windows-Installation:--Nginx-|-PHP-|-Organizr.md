@@ -67,11 +67,12 @@ Install NSSM by following steps 1 & 2 from [here.](https://github.com/causefx/Or
 
 7. On the opened cmd prompt type in “nssm start php” (without the quotes) to start the PHP service.
 8. If the installed PHP service doesn’t start, then try manually running the ‘php-cgi.exe’ file in C:\nginx\php\  , If you get a missing ‘VCRUNTIME’ related error then follow the solution on this link: http://stackoverflow.com/questions/30811668/php-7-missing-vcruntime140-dll
-7. Make a copy  of one of the php.ini-development or php.ini-production files and rename it to php.ini
-8. Open the php.ini file and search for the following and uncomment each:
+9. Make a copy  of one of the php.ini-development or php.ini-production files and rename it to php.ini
+10. Open the php.ini file and search for the following and uncomment each:
 * extension_dir = "ext"
 * extension=php_openssl.dll
 * extension=php_pdo_sqlite.dll
+11. On the opened cmd prompt type in “nssm restart php” (without the quotes) to restart the PHP service to apply the changes in php.ini.
 
 
 **Note:** Organizr requires php_pdo_sqlite.dll & php_openssl.dll extensions
@@ -80,9 +81,8 @@ Install NSSM by following steps 1 & 2 from [here.](https://github.com/causefx/Or
 
 1. Make sure you have setup Niginx and PHP
 2. Make sure you have enabled php_pdo_sqlite.dll & php_openssl.dll PHP extensions.
-2. [Download](https://github.com/causefx/Organizr/releases) the latest release of Organizr.
-3. Open the downloaded organizr zip file and copy all files and paste them in the web root folder c:\nginx\html\ 
+3. [Download](https://github.com/causefx/Organizr/releases) the latest release of Organizr.
+4. Open the downloaded organizr zip file and copy all files and paste them in the web root folder c:\nginx\html\ 
+* OR If you prefer you can create sub-directory called organizr under c:\nginx\html and paste the copied organizr files in that folder. 
+5. Goto http(s)://localhost/index.php
 
-</br> **OR** </br>
-
-3. If you prefer you can create sub-directory called organizr under c:\nginx\html and paste the copied organizr files in that folder. 
