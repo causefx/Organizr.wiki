@@ -1,7 +1,8 @@
 # Installing Nginx & Running it as a Service
 
-***Note:** There is an issue running NSSM created services on the Windows 10 Creator's Update, after you've created the services run the following command for each service `nssm set ServiceName AppNoConsole 1`  in cmd (run as admin)
+***Note 1:** There is an issue running NSSM created services on the Windows 10 Creator's Update, after you've created the services run the following command for each service `nssm set ServiceName AppNoConsole 1`  in cmd (run as admin)
 
+***Note 2:** For the above to work, you would also need to grab the latest pre-release build from https://nssm.cc/builds
 ## Step 1: Installing Nginx
 
 
@@ -50,7 +51,9 @@
 10. To verify, open a browser and type localhost and press enter. If you get "Welcome to nginx!” message then Nginx has been installed successfully.
 
 # Installing PHP & Running as a service on Windows
-***Note:** There is an issue running NSSM created services on the Windows 10 Creator's Update, after you've created the services run the following command for each service `nssm set ServiceName AppNoConsole 1`  in cmd (run as admin)
+***Note 1:** There is an issue running NSSM created services on the Windows 10 Creator's Update, after you've created the services run the following command for each service `nssm set ServiceName AppNoConsole 1`  in cmd (run as admin)
+
+***Note 2:** For the above to work, you would also need to grab the latest pre-release build from https://nssm.cc/builds
 
 ## Installing PHP for Windows
 
