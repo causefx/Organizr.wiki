@@ -1,4 +1,4 @@
-# Synology Installation: Nginx | PHP | Organizr
+# Installing "Web server" and configure PHP
 
 ## Step 1: Installing and configure Nginx
 
@@ -18,6 +18,8 @@
 3. Activate extension for: Openssl, pdo_sqlite, sqlite3, zip
 
 
+
+# Installing "Organizr" and configure access
 
 ## Step 3: Installing Organizr
 
