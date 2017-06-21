@@ -1,25 +1,35 @@
 ## Tab Creation
-When creating Tabs, type in the name of the tab and hit ``Enter`` this will drop it down to the list where you can fill out the rest of the data.
 
-Name = The Name of Your Tab
+When you, for the first time, navigate to ``Settings -> Edit Tabs``, you will be presented with a mostly-blank page.
 
-URL = URL of The Tab's Location
+First, hit ``New Tab`` to begin creating your tabs.
 
-Icon = Font Awesone icon
+### Fields
 
-Icon URL = If this is filled out, it will use this icon instead of the Font Awesome one
+``Name``: The Name of Your Tab
 
-Default = Checking this option will make this tab load first
+``URL``: URL of The Tab's Location - Can be the URI after your URL: like ``/sonarr`` instead of ``example.com/sonarr``
 
-Active = Checking this option will enable the tab for your page
+``Icon URL``: When you hit the button ``View Icons``, the page will extend downward, showing you the built-in icons. When you hover over one you can see the "url" of that icon:
 
-User = This option enables this tab for Admins and Users but not Guests
+    images/organizr-load-w-thick.gif
 
-Guest = This option enables the tab for Admin, Users and Guests
+When you click on an icon, it will send the text of the link to your clipboard, shrink the icons, all to allow you to input the image's url.
 
-No iFrame = This option makes it so when you click the tab it will open in a new window (Used for apps that block iFrames)
+``Icon``: Font Awesome Icon
 
+``Default``: Checking this option will make this tab and its content, basically, be your "homepage". (SEE ALSO [Optional-Homepage](./Optional-Homepage.md))
 
-Once the cookie expires you will need to login again
+``Active``: Checking this option will activate the tab to appear on your page
 
-If you aren't logged in you or any guest will only see your guest enabled tabs
+``User``: This option enables this tab for Admins and Users but not Guests
+
+``Guest``: This option enables the tab for Admin, Users and Guests
+
+``No iFrame``: This option makes it so when you click the tab it will open in a new window (Used for apps that block iFrames)
+
+#### NOTE
+
+Once your login cookies expire, you will need to login again to view all of your restricted content.
+
+If you aren't logged in you or if any guests land on your Organizr Page, you and they will only see your guest enabled tabs,
