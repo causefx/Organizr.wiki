@@ -20,5 +20,9 @@
 [See Instructions](https://github.com/causefx/Organizr/wiki/NAS-Installation)
 
 ***
+### Docker Container Installation
+[See Instructions](https://github.com/causefx/Organizr/wiki/Docker-Installation)
+
+***
 ### Installation Troubleshooting 
 [See Instructions](https://github.com/causefx/Organizr/wiki/Installation-Troubleshooting)
