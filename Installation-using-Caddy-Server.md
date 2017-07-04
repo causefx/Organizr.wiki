@@ -111,7 +111,7 @@ http://localhost {
 # Installing Organizr
 
 1. [Download](https://github.com/causefx/Organizr/releases) the lastest release of Organizr
-1. Extract the Organizr 1.xx folder into a C:\Caddy\www\Organizr
+1. Extract the contents of the Organizr 1.xx folder into a new folder named Organizr located at C:\Caddy\www
 
 # Testing Organizr
 
