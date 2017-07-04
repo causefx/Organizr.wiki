@@ -2,6 +2,6 @@
 
 [Usage](https://github.com/causefx/Organizr/wiki/Using-Organizr)
 
-[Authentication](https://github.com/causefx/Organizr/wiki/Authentication)
+[Authentication & Security](https://github.com/causefx/Organizr/wiki/Authentication)
 
 [Fail2Ban](https://github.com/causefx/Organizr/wiki/Fail2Ban-Integration)
