@@ -1,0 +1,126 @@
+
+1. These instructions assume you already have a domain name, free or paid, and have it registered with a DNS to point to your new server install. 
+1. If you have no idea what that last sentence was talking about you can get a general idea by going [here](https://www.dnsexit.com/Direct.sv?cmd=dynDns). You can choose to use this service or one of many, many others but either way the page gives a fair exlaination of how the services work. 
+
+The main benefit of using Caddy (especially for Windows users) is automatic HTTPS.
+
+## Install Caddy Server
+
+1. Head over to [Caddy's download page](https://caddyserver.com/download) and grab a copy of Caddy Web Server.
+1. Create a folder on your system drive (ex: C:\Caddy)
+1. extract the contects of the downloaded archive to that folder 
+
+![C:\Caddy Screenshot](http://i.imgur.com/QQNSo6y.jpg)
+
+# Install PHP
+
+1. Head over to [http://windows.php.net/download](http://windows.php.net/download)
+1. Extract the contents of the downloaded zip to a folder called php 
+1. Place the newly created php folder in  your C:\Caddy directory
+1. Rename php.ini-development or php.ini-production to just php.ini
+1. Open the ini in your favorite text editor and remove the ; form the from of the following statements
+ What each function is used for is outlined [here](https://github.com/causefx/Organizr/wiki). You can leave some off if 
+ you don't plan to use those features. You may also set up mail for password resets if preferred. 
+```
+;extension=php_pdo_sqlite.dll
+;extension=php_sqlite3.dll
+;extension=php_openssl.dll
+;extension=php_curl.dll
+
+```
+# Make a root directory for the web server
+
+1. Create a  folder inside C:\Caddy and name it www
+1. This folder will be the location where all of the web site files will live, 
+having these files seperated just makes things a bit cleaner and reduces confusion once the folders get more files in them. 
+
+# Make a caddyfile
+The caddyfile is a config file that caddy reads on startup in order to determine how to direct users to your pages. 
+(newer versions of Caddy Server also allow an additional file called common.conf which can be called from the caddyfile
+for more versitility but we will not use them both at this stage)
+
+1. Using a text editor ([Notepad++ Recommended](https://notepad-plus-plus.org/download/v7.4.2.html)) create a file called 
+   "caddyfile" (there is no extension) inside your C:\Caddy
+   Note- Windows defaults to hiding extensions, if you can open the file without having to select a program then it's not 
+   actually a file without an extension.
+1. Copy the below into your caddyfile then save the file. 
+```
+domain.com {  #replace domain.com with your site 
+ 
+# The below listed starup command opens php when you open Caddy Server
+  startup /caddy/php/php-cgi -b 127.0.0.1:9000 &
+ 
+# Sets the root folder for your website
+  ext .html .htm .php
+  root /caddy/www
+  
+  gzip
+
+# This is an example for accessing sonarr at http://domain.com/sonarr but 
+# can be modified for many other similar services. Remember you have a setting in these
+# apps where you tell it where the proxy is located for it to be able to find resources. 
+# In this case that blank would be filled in with /sonarr
+
+  proxy /sonarr 127.0.0.1:8989 {
+    transparent
+  }
+ 
+}
+ 
+#localhost block, typically this would have a duplicate of the above listed sites but this 
+#will remain blank in this config since it will be better filled later by using common.conf
+ 
+http://localhost {
+
+  ext .html .htm .php
+  root /caddy/www
+  
+  gzip
+ 
+}
+ 
+# this block would also access sonarr service but would do so as http://sonarr.domain.com
+# This option also requires addition steps as the DNS level to make sure sonarr.domain.com points at this server
+# If this option is used in place of the above version there is no need to fill in the proxy setting
+# If that setting remains then the site would not work as expected.
+
+# Remove the # at the begninning of the lines below to use this option
+# sonarr.domain.com {
+# 
+#  gzip
+# 
+#  proxy / 127.0.0.1:8989 {
+#    transparent
+#  }
+# 
+#}
+ 
+```
+# Make a generic web page
+
+1. Before we set up Organizr we need a test html to prove Caddy is working. 
+1. Creat a file called index.html and type anything you want into the file. Just plain text as a message to yourself. 
+1. Place your index.html file in the c:\Caddy\www
+
+# Test Caddy
+
+1. Double click caddy.exe, you should see a command window open that shows the URL for your website in a few different forms. 
+1. On the server computer, open a browser and type localhost in the address bar. Did your personal message show up in the broswer? Yay! It works. 
+1. Next test, on a seperate network (cell phone without wifi on would work) navigate to yourdomain.com. You should see your message again assuming your server, router port forwarding, and DNS are set up correctly. 
+
+# Installing Organizr
+
+1. [Download](https://github.com/causefx/Organizr/releases) the lastest release of Organizr
+1. Extract the Organizr 1.xx folder into a C:\Caddy\www\Organizr
+
+# Testing Organizr
+
+Navigate to yourdomain.com/organizr from the external device (phone?) and you should have an Organizr loading screen. 
+
+
+If you see issues with 502 gateway errors then see [here](https://github.com/causefx/Organizr/issues/390) for the solution
+
+More information on the caddyfile here [https://caddyserver.com/docs/http-caddyfile](https://caddyserver.com/docs/http-caddyfile)
+
+If you will have many services running behind Caddy this would be a good staring point for a more detailed [caddyfile](https://pastebin.com/bLVJ4vsN) and [common.conf](https://pastebin.com/hdDKbcSV) file. 
+
