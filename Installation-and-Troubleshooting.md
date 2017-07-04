@@ -24,5 +24,9 @@
 [See Instructions](https://github.com/causefx/Organizr/wiki/Docker-Installation)
 
 ***
+### Caddy Installation
+[See Instructions](https://github.com/causefx/Organizr/wiki/Caddy-Installation)
+
+***
 ### Installation Troubleshooting 
 [See Instructions](https://github.com/causefx/Organizr/wiki/Installation-Troubleshooting)
