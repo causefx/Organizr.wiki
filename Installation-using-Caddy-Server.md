@@ -117,7 +117,7 @@ http://localhost {
 
 Navigate to yourdomain.com/organizr from the external device (phone?) and you should have an Organizr loading screen. 
 
-
+___
 If you see issues with 502 gateway errors then see [here](https://github.com/causefx/Organizr/issues/390) for the solution
 
 More information on the caddyfile here [https://caddyserver.com/docs/http-caddyfile](https://caddyserver.com/docs/http-caddyfile)
