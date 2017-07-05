@@ -4,11 +4,11 @@
 
 The main benefit of using Caddy (especially for Windows users) is automatic HTTPS.
 
-## Install Caddy Server
+## Install Caddy Server on Windows
 
 1. Head over to [Caddy's download page](https://caddyserver.com/download) and grab a copy of Caddy Web Server.
 1. Create a folder on your system drive (ex: C:\Caddy)
-1. extract the contects of the downloaded archive to that folder 
+1. extract the contents of the downloaded archive to that folder 
 
 ![C:\Caddy Screenshot](http://i.imgur.com/QQNSo6y.jpg)
 
@@ -18,8 +18,7 @@ The main benefit of using Caddy (especially for Windows users) is automatic HTTP
 1. Extract the contents of the downloaded zip to a folder called php 
 1. Place the newly created php folder in  your C:\Caddy directory
 1. Rename php.ini-development or php.ini-production to just php.ini
-1. Open the ini in your favorite text editor and remove the ; from the front of the following statements
- What each function is used for is outlined [here](https://github.com/causefx/Organizr/wiki). You can leave some off if 
+1. Open the ini in your favorite text editor and remove the ; from the front of the following statements. What each function is used for is outlined [here](https://github.com/causefx/Organizr/wiki). You can leave some off if 
  you don't plan to use those features. You may also set up mail for password resets if preferred. 
 ```
 ;extension=php_pdo_sqlite.dll
@@ -40,7 +39,7 @@ The caddyfile is a config file that caddy reads on startup in order to determine
 for more versitility but we will not use them both at this stage)
 
 1. Using a text editor ([Notepad++ Recommended](https://notepad-plus-plus.org/download/v7.4.2.html)) create a file called 
-   "caddyfile" (there is no extension) inside your C:\Caddy
+   "caddyfile" (there is no extension) inside C:\Caddy
 
    Note- Windows defaults to hiding extensions, if you can open the file without having to select a program then it's 
    likely not the way it needs to be as the extension is probably just hidden.
@@ -81,33 +80,33 @@ http://localhost {
 }
  
 # this block would also access sonarr service but would do so as http://sonarr.domain.com
-# This option also requires addition steps as the DNS level to make sure sonarr.domain.com points at this server
-# If this option is used in place of the above version there is no need to fill in the proxy setting
+# This option also requires additional steps at the DNS level to make sure sonarr.domain.com points at this server.
+# If this option is used in place of the above version there is no need to fill in the proxy setting as outlined above
 # If that setting remains then the site would not work as expected.
 
-# Remove the # at the begninning of the lines below to use this option
+### Remove the # at the begninning of the lines below to use this option
 # sonarr.domain.com {
-# 
 #  gzip
 # 
 #  proxy / 127.0.0.1:8989 {
 #    transparent
 #  }
-# 
 #}
  
 ```
 # Make a generic web page
 
 1. Before we set up Organizr we need a test html to prove Caddy is working. 
-1. Creat a file called index.html and type anything you want into the file. Just plain text as a message to yourself. 
-1. Place your index.html file in the c:\Caddy\www
+1. Create a file called index.html and type anything you want into the file. Just plain text as a message to yourself. 
+1. Place your index.html file in the c:\Caddy\www folder
 
 # Test Caddy
 
-1. Double click caddy.exe, you should see a command window open that shows the URL for your website in a few different forms. 
+1. Double click caddy.exe, if this is the first run Caddy will prompt you to provide a recovery email address for certificate recovery if required.
+1. you may or may not have to reopen caddy once this portion is complete.
+1. you should see a command window open that shows the URL for your website in a few different forms once caddy is ready to work. (if the windows open then immediatly closes you may need to run it from a command window in order to read the error message)
 1. On the server computer, open a browser and type localhost in the address bar. Did your personal message show up in the broswer? Yay! It works. 
-1. Next test, on a seperate network (cell phone without wifi on would work) navigate to yourdomain.com. You should see your message again assuming your server, router port forwarding, and DNS are set up correctly. 
+1. Next test, on a seperate network (a cell phone without wifi enabled would work) navigate to yourdomain.com. You should see your message again assuming your server, windows firewall, router port forwarding, and DNS are set up correctly. 
 
 # Installing Organizr
 
