@@ -4,7 +4,7 @@
 
 The main benefit of using Caddy (especially for Windows users) is automatic HTTPS.
 
-## Install Caddy Server on Windows
+# Install Caddy Server on Windows
 
 1. Head over to [Caddy's download page](https://caddyserver.com/download) and grab a copy of Caddy Web Server.
 1. Create a folder on your system drive (ex: C:\Caddy)
@@ -12,7 +12,7 @@ The main benefit of using Caddy (especially for Windows users) is automatic HTTP
 
 ![C:\Caddy Screenshot](http://i.imgur.com/QQNSo6y.jpg)
 
-# Install PHP
+## Install PHP
 
 1. Head over to [http://windows.php.net/download](http://windows.php.net/download)
 1. Extract the contents of the downloaded zip to a folder called php 
@@ -27,13 +27,13 @@ The main benefit of using Caddy (especially for Windows users) is automatic HTTP
 ;extension=php_curl.dll
 
 ```
-# Make a root directory for the web server
+## Make a root directory for the web server
 
 1. Create a  folder inside C:\Caddy and name it www
 1. This folder will be the location where all of the web site files will live, 
 having these files seperated just makes things a bit cleaner and reduces confusion once the folders get more files in them. 
 
-# Make a caddyfile
+## Make a caddyfile
 The caddyfile is a config file that caddy reads on startup in order to determine how to direct users to your pages. 
 (newer versions of Caddy Server also allow an additional file called common.conf which can be called from the caddyfile
 for more versitility but we will not use them both at this stage)
@@ -94,13 +94,13 @@ http://localhost {
 #}
  
 ```
-# Make a generic web page
+## Make a generic web page
 
 1. Before we set up Organizr we need a test html to prove Caddy is working. 
 1. Create a file called index.html and type anything you want into the file. Just plain text as a message to yourself. 
 1. Place your index.html file in the c:\Caddy\www folder
 
-# Test Caddy
+## Test Caddy
 
 1. Double click caddy.exe, if this is the first run Caddy will prompt you to provide a recovery email address for certificate recovery if required.
 1. you may or may not have to reopen caddy once this portion is complete.
@@ -108,12 +108,12 @@ http://localhost {
 1. On the server computer, open a browser and type localhost in the address bar. Did your personal message show up in the broswer? Yay! It works. 
 1. Next test, on a seperate network (a cell phone without wifi enabled would work) navigate to yourdomain.com. You should see your message again assuming your server, windows firewall, router port forwarding, and DNS are set up correctly. 
 
-# Installing Organizr
+## Installing Organizr
 
 1. [Download](https://github.com/causefx/Organizr/releases) the lastest release of Organizr
 1. Extract the contents of the Organizr 1.xx folder into a new folder named Organizr located at C:\Caddy\www
 
-# Testing Organizr
+## Testing Organizr
 
 Navigate to yourdomain.com/organizr from the external device (phone?) and you should have an Organizr loading screen. 
 
