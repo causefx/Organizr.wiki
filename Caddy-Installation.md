@@ -41,8 +41,9 @@ for more versitility but we will not use them both at this stage)
 
 1. Using a text editor ([Notepad++ Recommended](https://notepad-plus-plus.org/download/v7.4.2.html)) create a file called 
    "caddyfile" (there is no extension) inside your C:\Caddy
-   Note- Windows defaults to hiding extensions, if you can open the file without having to select a program then it's not 
-   actually a file without an extension.
+
+   Note- Windows defaults to hiding extensions, if you can open the file without having to select a program then it's 
+   likely not the way it needs to be as the extension is probably just hidden.
 1. Copy the below into your caddyfile then save the file. 
 ```
 domain.com {  #replace domain.com with your site 
