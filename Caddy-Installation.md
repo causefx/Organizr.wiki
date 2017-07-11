@@ -167,6 +167,7 @@ plexpy.my-domain.com {
     # for admin or user as necessary
 		upstream url=https://my-domain.com/auth-users,cookies=true
 	}
+}
 
 ```
 Now you should be able to limit access to pages based on the current status of Organizr log in. The proxy listed in on whichever list will limit access to only those users currently logged into Organizr and with a minimum user group of the specified type. 
