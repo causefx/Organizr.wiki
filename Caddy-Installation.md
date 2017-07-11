@@ -6,8 +6,10 @@ The main benefit of using Caddy (especially for Windows users) is automatic HTTP
 
 # Install Caddy Server on Windows
 
-1. Head over to [Caddy's download page](https://caddyserver.com/download) and grab a copy of Caddy Web Server.
-1. Create a folder on your system drive (ex: C:\Caddy)
+1. Head over to [Caddy's download page](https://caddyserver.com/download)
+1. select the add plugins option and select http.reauth, then select done. 
+1. Click the download button. Sometime is takes a moment to begin the download as the exe is compiled with your plugin before it begins.  
+1. Create a folder on your system drive named Caddy (ex: C:\Caddy)
 1. extract the contents of the downloaded archive to that folder 
 
 ![C:\Caddy Screenshot](http://i.imgur.com/QQNSo6y.jpg)
@@ -118,6 +120,58 @@ http://localhost {
 Navigate to yourdomain.com/organizr from the external device (phone?) and you should have an Organizr loading screen. 
 
 ___
+
+## Server Authentication using http.reauth
+
+[http.reauth](https://github.com/freman/caddy-reauth) is a plug in for caddy that allows you to use the internal auth.php file in Organizr to authenticate users who are or are not allow to view web pages present on your server.(All thanks goes to user freman for [tweaking his code to allow this](https://github.com/freman/caddy-reauth/issues/1))
+
+add the following lines to your existing caddyfile/common.conf as required. 
+```
+my-domain{
+   # This code allows your browser/server to look at Organizr and verify if the currently logged in user's status is 
+   # admin, user, or neither. This is based on assigned group in Organizer's "Manage users" tab
+	proxy /auth-admin https://my-domain.com/Organizr/auth.php?admin
+	proxy /auth-user https://my-domain.com/Organizr/auth.php?user
+	
+   # this is where the protection happens. there is one call for users and one for admins
+	reauth {
+		path /sonarr   # protect what i have set a proxy to be called /sonarr
+             #  path /radarr   # other directories can be listed
+             #  path /sabnzbd
+   # if someone is not authorized for a page, send them here instead of allowing 
+   # them through to the intended page
+                failure redirect target=https://my-domain.com/organizr
+   # The above listed directories with be pretected from anyone not listed in Organizr as an Admin
+		upstream url=https://my-domain.com/auth-admin,cookies=true
+	}
+	
+	reauth {
+		path /ombi
+              # path /otherStuff # other directories can be listed as required
+                failure redirect target=https://my-domain.com/organizr
+   # This bracket does the same as the above annotated bracket but the minimum required group is User
+		upstream url=https://my-domain.com/auth-users,cookies=true
+	}
+
+## pre existing caddyfile code continued here
+
+}
+
+## Using a sub domain. 
+plexpy.my-domain.com {
+
+	reauth {
+		path /  #you want to protect the entire subdomain
+                failure redirect target=https://my-domain.com/organizr
+    # Since each subdomain requires a separate instance of the reauth{} you must change the below line 
+    # for admin or user as necessary
+		upstream url=https://my-domain.com/auth-users,cookies=true
+	}
+
+```
+Now you should be able to limit access to pages based on the current status of Organizr log in. The proxy listed in on whichever list will limit access to only those users currently logged into Organizr and with a minimum user group of the specified type. 
+___ 
+
 If you see issues with 502 gateway errors then see [here](https://github.com/causefx/Organizr/issues/390) for the solution
 
 More information on the caddyfile here [https://caddyserver.com/docs/http-caddyfile](https://caddyserver.com/docs/http-caddyfile)
