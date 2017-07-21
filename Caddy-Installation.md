@@ -150,7 +150,7 @@ my-domain{
               # path /otherStuff # other directories can be listed as required
                 failure redirect target=https://my-domain.com/organizr
    # This bracket does the same as the above annotated bracket but the minimum required group is User
-		upstream url=https://my-domain.com/auth-users,cookies=true
+		upstream url=https://my-domain.com/auth-user,cookies=true
 	}
 
 ## pre existing caddyfile code continued here
@@ -165,7 +165,7 @@ plexpy.my-domain.com {
                 failure redirect target=https://my-domain.com/organizr
     # Since each subdomain requires a separate instance of the reauth{} you must change the below line 
     # for admin or user as necessary
-		upstream url=https://my-domain.com/auth-users,cookies=true
+		upstream url=https://my-domain.com/auth-user,cookies=true
 	}
 }
 
