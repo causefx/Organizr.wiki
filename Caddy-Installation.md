@@ -1,6 +1,6 @@
 
 1. These instructions assume you already have a domain name, free or paid, and have it registered with a DNS to point to your new server install. 
-1. If you have no idea what that last sentence was talking about you can get a general idea by going [here](https://www.dnsexit.com/Direct.sv?cmd=dynDns). You can choose to use this service or one of many, many others but either way the page gives a fair exlaination of how the services work. 
+1. If you have no idea what that last sentence was talking about you can get a general idea by going [here](https://www.dnsexit.com/Direct.sv?cmd=dynDns). You can choose to use this service or one of many, many others but either way the page gives a fair explanation of how the services work. 
 
 The main benefit of using Caddy (especially for Windows users) is automatic HTTPS.
 
