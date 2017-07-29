@@ -21,7 +21,7 @@ The main benefit of using Caddy (especially for Windows users) is automatic HTTP
 1. Place the newly created php folder in  your C:\Caddy directory
 1. Rename php.ini-development or php.ini-production to just php.ini
 1. Open the ini in your favorite text editor and remove the ; from the front of the following statements. What each function is used for is outlined [here](https://github.com/causefx/Organizr/wiki). You can leave some off if 
- you don't plan to use those features. You may also set up mail for password resets if preferred. 
+ you don't plan to use those features.
 ```
 ;extension=php_pdo_sqlite.dll
 ;extension=php_sqlite3.dll
