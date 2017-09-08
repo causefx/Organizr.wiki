@@ -130,6 +130,10 @@ add the following lines to your existing caddyfile/common.conf as required.
 my-domain{
    # This code allows your browser/server to look at Organizr and verify if the currently logged in user's status is 
    # admin, user, or neither. This is based on assigned group in Organizer's "Manage users" tab
+   # Admin allows users to see Admin, User, and guest pages
+   # User allows a user to see User and Guest pages. 
+   # Guest pages should not be assigned to either of these options. 
+
 	proxy /auth-admin https://my-domain.com/Organizr/auth.php?admin
 	proxy /auth-user https://my-domain.com/Organizr/auth.php?user
 	
