@@ -132,7 +132,8 @@ my-domain{
    # admin, user, or neither. This is based on assigned group in Organizer's "Manage users" tab
    # Admin allows users to see Admin, User, and guest pages
    # User allows a user to see User and Guest pages. 
-   # Guest pages should not be assigned to either of these options. 
+   # Guest pages should not be assigned to either of these options.
+   # each page should only be present in ONE of the blocks if auth is required.
 
 	proxy /auth-admin https://my-domain.com/Organizr/auth.php?admin
 	proxy /auth-user https://my-domain.com/Organizr/auth.php?user
