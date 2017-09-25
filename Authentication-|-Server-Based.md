@@ -7,10 +7,10 @@ Place a new location block under your server config like this:
 ```
 location /auth-admin {
                 internal;
-                #There are two methods, please try either:
-                rewrite ^ /auth.php?admin&ban=someone,thisperson;
-                #Or this one:
                 proxy_pass https://[my domain]/auth.php?user;
+                proxy_pass_request_body off;
+                proxy_set_header Content-Length "";
+                proxy_set_header X-Original-URI $request_uri;
 }
 ```
 
