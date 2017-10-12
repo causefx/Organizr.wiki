@@ -23,7 +23,7 @@ What this guide will not show you, is how to install other programs into your, h
 1. Download the latest Master branch from [Organizr's Github](https://github.com/causefx/Organizr)
 1. Extract the inner contents of the Organizer-master.zip you just downloaded (Organizr-master.zip\Organizer-Master\!EXTRACT THIS FILE STRUCTURE!) to your project folder that you created (ex. C:\WPNXM\www\organizr)
 
-###Step 2: Generate and Verify your SSL certificate for NGINX - I will not be going into detail on this topic
+### Step 2: Generate and Verify your SSL certificate for NGINX - I will not be going into detail on this topic
 This can be very confusing if you have never done so before - Google is your friend and so is trial and error
 1.  WPN-XM has openssl pre-installed - navigate to C:\WPNXM\bin\openssl to use its functions
 
@@ -34,7 +34,7 @@ The following links were instrumental in creating an SSL cert:
 
 Note: I recommend HTTP verification, and understand that you do need to have access to your domains e-mail in order to fully register your SSL cert.
 
-###Step 3: Configure NGINX and start your server
+### Step 3: Configure NGINX and start your server
 1.  Navigate to "C:\WPNXM\bin\nginx\conf\domains-enabled" and create a config file (Ex. server.conf)
     1. This will automatically be called by the stock nginx.conf in the bin folder. Please only create new configs in this folder
 2.  The sample below includes reverse proxies as well as SSL for some popular usenet services, feel free to change the config to suit your needs:
