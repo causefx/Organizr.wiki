@@ -4,7 +4,7 @@
 
 ```
         location /plex/ {
-            proxy_pass http://plex-upstream/;
+            proxy_pass http://PlexIP:32400/;
             include config/proxy.conf;
         }
         if ($http_referer ~* /plex/) {
