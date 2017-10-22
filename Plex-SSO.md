@@ -1,5 +1,3 @@
-# Plex SSO
-
 **Note:** Plex SSO doesn't work on a subdomain i.e. plex.domain.com, you would need to setup Plex as a sub-directory on Nginx i.e. domain.com/plex. To do that, use the following Nginx config for plex, don't tweak anything:
 
 ## **Part 1: Nginx setup**
