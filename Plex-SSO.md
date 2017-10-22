@@ -45,25 +45,48 @@ After you've added the above, go to domain.com/plex and see if Plex loads up for
 
 There are 2 ways to do this, if the 1st method doesn't work for you, try the other.
 
-### 1. Using full URL for the Plex tab
+### Method 1. Using full URL for the Plex tab
 
 **a) Edit tabs page [Settings > Edit Tabs]**
 
 ![](https://i.imgur.com/q311L2U.png)
 
-Tab Name = Plex
+_Tab Name = Plex_
 
-Tab URL  = https://domain.com/plex
+_Tab URL  = https://domain.com/plex_
 
 **b) Plex Homepage Settings [Settings > Edit Homepage > Plex]**
 
 ![](https://i.imgur.com/jsQJMo7.png)
 
-Plex URL      = http://YourLocalPlexIP:32400
+_Plex URL      = http://YourLocalPlexIP:32400_
 
-Plex Token    = Click on 'GET PLEX TOKEN'
+_Plex Token    = Click on 'GET PLEX TOKEN'_
 
-Plex Tab Name = plex
+_Plex Tab Name = plex_
 
-Plex Tab URL  = https://domain.com/plex
+_Plex Tab URL  = https://domain.com/plex_
+
+### Method 2. Using only the base URL i.e /plex
+**Note:** Use this only if method 1 didn't work for you
+
+**a) Edit tabs page [Settings > Edit Tabs]**
+
+![](https://i.imgur.com/cy42wL6.png)
+
+_Tab Name = Plex_
+
+_Tab URL  = /plex_
+
+**b) Plex Homepage Settings [Settings > Edit Homepage > Plex]**
+
+![](https://i.imgur.com/lB7wmsa.png)
+
+_Plex URL      = http://YourLocalPlexIP:32400_
+
+_Plex Token    = Click on 'GET PLEX TOKEN'_
+
+_Plex Tab Name = plex_
+
+_Plex Tab URL  = /plex_
 
