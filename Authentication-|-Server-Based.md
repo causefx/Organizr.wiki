@@ -62,5 +62,5 @@ Just include this block line anywhere in your NGINX config:
 ```
 location ~\.(json|db|log|)$ {
     return 404;
-	}
+}
 ```
