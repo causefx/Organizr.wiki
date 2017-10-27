@@ -52,7 +52,15 @@ Set anywhere in your NGINX config:
 ## Block Access to the .json files
 Just include this block line anywhere in your NGINX config:
 ```
-location /.json$ {
-    deny all;
+ location ~ (\.json$) {
+    return 404;
 }
+```
+***
+## Block Access to Multiple Extensions
+Just include this block line anywhere in your NGINX config:
+```
+location ~\.(json|db|log|)$ {
+    return 404;
+	}
 ```
