@@ -24,7 +24,7 @@ send_timeout 5m;
 proxy_read_timeout 240;
 proxy_send_timeout 240;
 proxy_connect_timeout 240;
-#proxy_hide_header X-Frame-Options;
+proxy_hide_header X-Frame-Options;
 # Basic Proxy Config
 proxy_set_header Host $host:$server_port;
 proxy_set_header X-Real-IP $remote_addr;
