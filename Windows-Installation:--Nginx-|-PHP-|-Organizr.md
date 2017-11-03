@@ -76,6 +76,13 @@ Install NSSM by following steps 1 & 2 from [here.](https://github.com/causefx/Or
 * extension=php_openssl.dll
 * extension=php_pdo_sqlite.dll
 * extension=php_curl.dll
+* extension=php_sqlite3.dll
+
+Also, uncomment the following line and add "ext" to the end of it:
+* sqlite3.extension_dir =
+
+So that is becomes: "sqlite3.extension_dir = ext" (without the quotes)
+
 11. On the opened cmd prompt type in “nssm restart php” (without the quotes) to restart the PHP service to apply the changes in php.ini.
 
 
