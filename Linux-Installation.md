@@ -1,5 +1,19 @@
-# Installing on Linux
+# Auto Installer for Linux (Debian/Ubuntu only!)
 
+We've got an auto installer script to get you up and running in a few mins.
+
+### How do I run the script?
+1. `sudo apt-get install git`
+2. `sudo git clone https://github.com/elmerfdz/OrganizrInstaller /opt/OrganizrInstaller`
+3. `cd /opt/OrganizrInstaller/ubuntu/oui`
+4. `sudo bash ou_installer.sh`
+
+![menu](https://i.imgur.com/p5pwo3k.png)
+
+5. Select option **4**, this will install all Organizr requirements (including Nginx & PHP). 
+It also creates the Nginx vhost config file for you. Once completed you can edit the Nginx vhost file as you please.
+
+# Manual Install on Linux 
 ## GIT
 1. `cd` to the parent directory of where you want to place Organizr.
 2. Run `sudo git clone https://github.com/causefx/Organizr`
