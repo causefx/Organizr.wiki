@@ -13,6 +13,8 @@ We've got an auto installer script to get you up and running in a few mins.
 5. Select option **4**, this will install all Organizr requirements (including Nginx & PHP). 
 It also creates the Nginx vhost config file for you. Once completed you can edit the Nginx vhost file as you please.
 
+***Note**: Debian 8 users, If you've got Php5.x installed then please follow this [solution](https://github.com/elmerfdz/OrganizrInstaller/wiki/PHP-Error-on-Debian-8) , no issues on Debian 9.2.1
+
 # Manual Install on Linux 
 ## GIT
 1. `cd` to the parent directory of where you want to place Organizr.
