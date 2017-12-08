@@ -13,7 +13,7 @@ We've got an auto installer script to get you up and running in a few mins.
 5. Select option **4**, this will install all Organizr requirements (including Nginx & PHP). 
 It also creates the Nginx vhost config file for you. Once completed you can edit the Nginx vhost file as you please.
 
-***Note**: Debian 8 users, If you've got PHP 5.x installed, please uninstall it first and then launch the script, select option 6 and followed by option 1 under Utilities 'Debian 8.x PHP7 fix', once done, go back to the main menu and run option 4. This step isn't required for Debian 9 users.
+***Note**: Debian 8 users, If you've got PHP 5.x installed, please uninstall it first and then launch the script, select option 6 and followed by option 1 under Utilities 'Debian 8.x PHP7 fix', once done, go back to the main menu and run option 4. This step isn't required for **Debian 9**.x users.
 
 ![utilities](https://i.imgur.com/iRMbif9.png)
 
