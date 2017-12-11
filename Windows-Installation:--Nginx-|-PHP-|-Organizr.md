@@ -1,4 +1,23 @@
-# Installing Nginx & Running it as a Service
+# Auto Installer
+1. Clone\Download the OWI repo from: https://github.com/elmerfdz/OrganizrInstaller
+2. Extract the zip file.
+3. Navigate to \OrganizrInstaller\windows\owi .
+4. Right-click on 'owi_installer.bat' and click on 'Run as administrator'
+
+**Note 1**: Installer will ask you for the Nginx install location, type in the full path as per the e.g. **c:\nginx**
+
+**Note 2**: You can use any drive for your nginx install but the script requires that you install it on the root directory as per the above example.
+
+**Note 3**: The installer will ask you to provide the password of the current user during installation, the nginx service requires that you run it under a user account instead of the 'Local System' account, if you don't then you won't be able to save and reload your Nginx config.
+
+### Tested on?
+- Windows 10 Pro (Fall creators update)
+- Windows Server 2012 R2
+
+### OS Architecture
+- Currently x64 bit OS only.
+
+# Manual Install: Installing Nginx & Running it as a Service
 
 ***Note 1:** There is an issue running NSSM created services on the Windows 10 Creator's Update, after you've created the services run the following command for each service `nssm set ServiceName AppNoConsole 1`  in cmd (run as admin)
 
