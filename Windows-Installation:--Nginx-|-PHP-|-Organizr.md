@@ -10,6 +10,13 @@
 
 **Note 3**: The installer will ask you to provide the password of the current user during installation, the nginx service requires that you run it under a user account instead of the 'Local System' account, if you don't then you won't be able to save and reload your Nginx config.
 
+### What does it do?
+- Downloads Nginx, PHP, NSSM and Visual C++ Redistributable
+- Creates services for Nginx and PHP
+- Downloads Organizr
+- Configures PHP as per Org requirements
+- Adds in a working Nginx conf file with PHP block enabled
+
 ### Tested on?
 - Windows 10 Pro (Fall creators update)
 - Windows Server 2012 R2
