@@ -2,7 +2,7 @@
 1. Clone\Download the OWI folder from: https://github.com/elmerfdz/OrganizrInstaller
 2. Extract the zip file.
 3. Navigate to \OrganizrInstaller\windows\owi .
-4. Right-click on 'owi_installer.bat' and click on 'Run as administrator'
+4. Right-click on 'owi_installer.bat' and click on '**Run as administrator**'
 
 **Note 1**: Installer will ask you for the Nginx install location, type in the full path as per the e.g. **c:\nginx**
 
