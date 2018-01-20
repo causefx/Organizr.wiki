@@ -25,6 +25,17 @@ After that you also have another optional argument you can add which is `ban`, t
 
 You may create as many authorization blocks as you need, one for admins only, i.e. auth-admin.  Only for any logged in users... etc...
 
+**Docker**
+
+If you use a docker container, the location block needs look like this:
+ ```
+location /auth-admin {
+internal;
+proxy_pass http://[dockerIP]:[port]/auth.php?admin;
+proxy_set_header Content-Length "";
+}
+```
+
 ***
 
 ## How to include the authorization block in a reverse proxy
