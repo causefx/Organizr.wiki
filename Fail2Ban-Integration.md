@@ -39,6 +39,18 @@
 `sudo service fail2ban restart`
 
 ***
+## Docker
+Because the Organizr container only logs the docker IP addresses e.g 172.17.0.2 you need to add this in the Organizr default nginx site file.
+Go to appdata\organizr\nginx\site-confs\default and add:
+
+```
+# get real IP
+real_ip_header X-Forwarded-For;
+set_real_ip_from 172.17.0.0/16;
+real_ip_recursive on;
+```
+Then restart the container
+
 Thanks to rix1337 for the fail2ban config:
 * [organizr-auth.conf](https://github.com/rix1337/docker-organizr/blob/master/root/etc/fail2ban/filter.d/organizr-auth.conf)
 * [jail.local](https://github.com/rix1337/docker-organizr/blob/master/root/defaults/jail.local)
