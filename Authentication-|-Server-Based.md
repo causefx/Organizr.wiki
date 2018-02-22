@@ -4,10 +4,22 @@ This guide assumes that you have Organizr already running under NGINX.
 Server Authentication will allow you to secure any/all location blocks, only allowing authenticated Organizr users or administrators access.
 ## How to create an authorization block
 Place a new location block under your server config like this:
+
+**Admin**
 ```
 location /auth-admin {
                 internal;
                 proxy_pass https://[my domain]/auth.php?admin;
+                proxy_pass_request_body off;
+                proxy_set_header Content-Length "";
+                proxy_set_header X-Original-URI $request_uri;
+}
+```
+**User**
+```
+location /auth-user{
+                internal;
+                proxy_pass https://[my domain]/auth.php?user;
                 proxy_pass_request_body off;
                 proxy_set_header Content-Length "";
                 proxy_set_header X-Original-URI $request_uri;
@@ -42,10 +54,21 @@ proxy_set_header Content-Length "";
 All you need to do is include one line per reverse proxy block as the very first line:
 `auth_request /auth-admin;` Where **/auth-admin** is the name of the authorization block you made.
 
-Here is a sample of a reverse proxy:
+Here is a sample of a reverse proxy with admin access only:
 ```
         location /[SERVICE] {
                 auth_request /auth-admin;
+                proxy_pass http://[IP]:[PORT];
+                add_header X-Frame-Options "SAMEORIGIN";
+                proxy_set_header Host $host;
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        }
+```
+Here is a sample of a reverse proxy with user access:
+```
+        location /[SERVICE] {
+                auth_request /auth-user;
                 proxy_pass http://[IP]:[PORT];
                 add_header X-Frame-Options "SAMEORIGIN";
                 proxy_set_header Host $host;
