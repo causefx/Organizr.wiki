@@ -82,20 +82,3 @@ Here is a sample of a reverse proxy with user access:
 Set anywhere in your NGINX config:  
 
 `error_page 400 401 402 403 404 /error.php?error=$status;`
-
-***
-## Block Access to .JSON Files
-Just include this block line anywhere in your NGINX config:
-```
- location ~ (\.json$) {
-    return 404;
-}
-```
-***
-## Block Access to Multiple Extensions
-Just include this block line anywhere in your NGINX config:
-```
-location ~\.(json|db|log|)$ {
-    return 404;
-}
-```
