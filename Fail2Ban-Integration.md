@@ -15,6 +15,14 @@
     failregex = ","username":"\S+","ip":"<HOST>","auth_type":"bad_auth"}
     ignoreregex =
 
+### fail2ban filter configuration for Organizr-V2
+
+```
+[Definition]
+failregex = ","username":"\S+","ip":"<HOST>","auth_type":"error"}
+ignoreregex =
+```
+
 ###  DEV NOTES:
 * Based on fail2ban filter configuration for nginx
 * Author: rix1337
