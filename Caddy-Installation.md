@@ -134,9 +134,6 @@ my-domain{
    # User allows a user to see User and Guest pages. 
    # Guest pages should not be assigned to either of these options.
    # each page should only be present in ONE of the blocks if auth is required.
-
-	proxy /auth-admin https://my-domain.com/Organizr/auth.php?admin
-	proxy /auth-user https://my-domain.com/Organizr/auth.php?user
 	
    # this is where the protection happens. there is one call for users and one for admins
 	reauth {
@@ -147,7 +144,7 @@ my-domain{
    # them through to the intended page
                 failure redirect target=https://my-domain.com/organizr
    # The above listed directories with be pretected from anyone not listed in Organizr as an Admin
-		upstream url=https://my-domain.com/auth-admin,cookies=true
+		upstream url=https://my-domain.com/Organizr/auth.php?admin,cookies=true
 	}
 	
 	reauth {
@@ -170,7 +167,7 @@ plexpy.my-domain.com {
                 failure redirect target=https://my-domain.com/organizr
     # Since each subdomain requires a separate instance of the reauth{} you must change the below line 
     # for admin or user as necessary
-		upstream url=https://my-domain.com/auth-user,cookies=true
+		upstream url=https://my-domain.com/Organizr/auth.php?user,cookies=true
 	}
 }
 
