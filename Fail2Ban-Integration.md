@@ -26,8 +26,9 @@ ignoreregex =
 ###  DEV NOTES:
 * Based on fail2ban filter configuration for nginx
 * Author: rix1337
+* 
 * 29.04.18 - Added "fix" for OrganizrV2 failed login line:
-* Example log line: ```date":"2018-03-09 10:28:57","username":"[username]","ip":"1.2.3.4","auth_type":"bad_auth"},{" ```
+* Example log line: ```date":"2018-03-09 10:28:57","username":"[username]","ip":"1.2.3.4","auth_type":"error"},{" ```
 * Last two characters (`{"`) are supposed to be on the next line, until then fail2ban regex can be adjusted.
 * Author: ndom91
 ***
