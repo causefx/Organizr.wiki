@@ -81,4 +81,9 @@ Here is a sample of a reverse proxy with user access:
 ## Custom Error Pages
 Set anywhere in your NGINX config:  
 
-`error_page 400 401 402 403 404 /error.php?error=$status;`
+### V1
+
+`error_page 400 401 402 403 404 405 408 500 502 503 504 /error.php?error=$status;`
+
+### V2
+`error_page 400 401 402 403 404 405 408 500 502 503 504  $scheme://$server_name/?error=$status;`
