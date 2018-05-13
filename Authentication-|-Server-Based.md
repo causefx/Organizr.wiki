@@ -88,7 +88,7 @@ location ~ /auth-(.*) {
 }
 ```
 
-#### To utilize the block drop "auth_request /auth-x;" within your location block, where x=OrgV2 group_id
+#### To utilize the block add "auth_request /auth-x;" within your location block, where x=OrgV2 group_id
 ```
 auth_request /auth-0;   #=Admin
 auth_request /auth-1;   #=Co-Admin 
