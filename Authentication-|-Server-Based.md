@@ -2,7 +2,9 @@
 This guide assumes that you have Organizr already running under NGINX.
 
 Server Authentication will allow you to secure any/all location blocks, only allowing authenticated Organizr users or administrators access.
-## How to create an authorization block
+## How to create an authorization block on V1
+
+
 Place a new location block under your server config like this:
 
 **Admin**
@@ -49,8 +51,39 @@ proxy_set_header Content-Length "";
 ```
 
 ***
+## How to create an authorization block on V2
 
-## How to include the authorization block in a reverse proxy
+Place the location block under your server config like this:
+```
+location ~ /auth-(.*) {
+	internal;
+	rewrite ^/auth-(.*) /api/?v1/auth&group=$1;
+}
+```
+
+#### To utilize the block drop "auth_request /auth-x;" within your location block, where x=OrgV2 group_id
+```
+auth_request /auth-0;   #=Admin
+auth_request /auth-1;   #=Co-Admin 
+auth_request /auth-2;   #=Super User 
+auth_request /auth-3;   #=Power User 
+auth_request /auth-4;   #=User
+auth_request /auth-998; #=Logged In
+auth_request /auth-999; #=Guest
+```
+
+**Docker**
+
+If you use a docker container, the location block needs look like this:
+
+```
+location ~ /auth-(.*) {
+        internal;
+        proxy_pass http://[docker/hostIP]:[port]/api/?v1/auth&group=$1;
+        proxy_set_header Content-Length "";
+}
+```
+## How to include the authorization block in a reverse proxy on V1
 All you need to do is include one line per reverse proxy block as the very first line:
 `auth_request /auth-admin;` Where **/auth-admin** is the name of the authorization block you made.
 
@@ -69,6 +102,22 @@ Here is a sample of a reverse proxy with user access:
 ```
         location /[SERVICE] {
                 auth_request /auth-user;
+                proxy_pass http://[IP]:[PORT];
+                add_header X-Frame-Options "SAMEORIGIN";
+                proxy_set_header Host $host;
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        }
+```
+
+## How to include the authorization block in a reverse proxy on V2
+All you need to do is include one line per reverse proxy block as the very first line:
+`auth_request /auth-0;` Where **/auth-0** is the access level for admin.
+
+Here is a sample of a reverse proxy with admin access:
+```
+        location /[SERVICE] {
+                auth_request /auth-0;
                 proxy_pass http://[IP]:[PORT];
                 add_header X-Frame-Options "SAMEORIGIN";
                 proxy_set_header Host $host;
