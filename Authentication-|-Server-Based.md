@@ -45,7 +45,7 @@ If you use a docker container, the location block needs look like this:
  ```
 location /auth-admin {
 internal;
-proxy_pass http://[dockerIP]:[port]/auth.php?admin;
+proxy_pass http://[docker/hostIP]:[port]/auth.php?admin;
 proxy_set_header Content-Length "";
 }
 ```
