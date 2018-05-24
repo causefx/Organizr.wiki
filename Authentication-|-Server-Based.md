@@ -137,3 +137,9 @@ Set anywhere in your NGINX config:
 
 ### V2
 `error_page 400 401 402 403 404 405 408 500 502 503 504  $scheme://$server_name/?error=$status;`
+
+##### Docker
+You need to add this in your config to make error pages work. 
+```
+proxy_intercept_errors on;
+```
