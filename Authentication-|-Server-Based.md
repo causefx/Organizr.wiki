@@ -19,7 +19,7 @@ location /auth-admin {
 ```
 **User**
 ```
-location /auth-user{
+location /auth-user {
                 internal;
                 proxy_pass https://[my domain]/auth.php?user;
                 proxy_pass_request_body off;
