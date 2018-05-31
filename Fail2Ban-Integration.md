@@ -40,8 +40,9 @@ ignoreregex =
     enabled = true
     port = http,https
     filter = organizr-auth
-    logpath = /var/www/html/loginLog.json   #path to Organizr logs
+    logpath = /var/www/html/loginLog.json
 
+`logpath = /var/www/html/loginLog.json` = path to Organizr logs
 ***
 
 
