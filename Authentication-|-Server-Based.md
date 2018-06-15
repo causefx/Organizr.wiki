@@ -149,15 +149,12 @@ proxy_intercept_errors on;
 Using Caddy and reauth you can accomplish the same using the following block:
 ```
   reauth {
-    path /sonarr   # protect what i have set a proxy to be called /sonarr
+    path /sonarr   # location that requires reauth
     # path /glances   # other directories can be listed
-    # path /portainer
-    # path /winadmin
-    #  path /sabnzbd
-    # if someone is not authorized for a page, send them here instead of allowing 
-    # them through to the intended page
-    failure redirect target=https://<your_domain>/organizr
-    # The above listed directories with be pretected from anyone not listed in Organizr as an Admin
-    upstream url=https://<your_domain>/organizr/api/?v1/auth&group=<group_id>,cookies=true
+    #
+    # if someone is not authorized for a page, send them here instead
+    failure redirect target=https://<your_domain>/
+
+    upstream url=https://<your_domain>/api/?v1/auth&group=<group_id>,cookies=true
   }
 ```
