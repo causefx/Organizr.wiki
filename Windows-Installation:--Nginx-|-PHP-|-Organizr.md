@@ -1,6 +1,6 @@
 # Auto Installer
 1. Clone\Download the OWI folder from: https://github.com/elmerfdz/OrganizrInstaller
-2. Extract the zip file.
+2. Extract the zip file to your **desktop**.
 3. Navigate to \OrganizrInstaller\windows\owi. **OR** Navigate to \OrganizrInstaller\windows\o2wi.  (Organizr v2 BETA)
 4. Right-click on 'owi_installer.bat' and click on '**Run as administrator**'
 
