@@ -19,7 +19,7 @@
 
 ```
 [Definition]
-failregex = ","username":"\S+","ip":"<HOST>","auth_type":"error"}...
+failregex = ","username":"\S+","ip":"<HOST>","auth_type":"error"}*
 ignoreregex =
 ```
 
