@@ -4,7 +4,7 @@ We need to get a jail up and running that can host Organizr. In the current vers
 iocage create --basejail --release=11.1-RELEASE --name=Organizr bpf=yes vnet=on dhcp=on
 iocage exec Organizr
 ```
-Afterwards, we must install the required files and allow them to run at boot.
+Afterwards, we must install the required packages and allow them to run at boot.
 ```
 pkg install -y nano nginx git php72 php72-curl php72-pdo php72-sqlite3 php72-simplexml php72-zip php72-openssl curl php72-hash php72-json php72-session php72-pdo_sqlite php72-filter
 sysrc nginx_enable=YES
