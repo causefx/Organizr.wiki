@@ -15,7 +15,7 @@ chown -R www:www /usr/local/www/
 ```
 
 ### 2. Setup PHP
-Edit php-fpm.conf and php.ini to the desired settings.
+Edit php-fpm.conf and php.ini to enable the required settings.
 ```
 echo 'listen = /var/run/php-fpm.sock' >> /usr/local/etc/php-fpm.conf
 echo 'listen.owner = www' >> /usr/local/etc/php-fpm.conf
