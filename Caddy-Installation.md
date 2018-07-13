@@ -24,9 +24,9 @@ The main benefit of using Caddy (especially for Windows users) is automatic HTTP
  you don't plan to use those features.
 ```
 ;extension=php_pdo_sqlite.dll
-;extension=php_sqlite3.dll
-;extension=php_openssl.dll
-;extension=php_curl.dll
+;extension=sqlite3 (can be php_sqlite3.dll on older php installations)
+;extension=openssl (can be php_openssl.dll on older php installations)
+;extension=curl (can be php_curl.dll on older php installations)
 
 ```
 ## Make a root directory for the web server
