@@ -1,5 +1,5 @@
 ### 1. Preparing the Jail
-We need to get a jail up and running that can host Organizr. In the current version of FreeNAS (11.1), the best method of accomplishing this is through using iocage CLI. As long as FreeNAS uses iocage this step shouldn't change.
+We need to get a jail up and running that can host Organizr. In the current version of FreeNAS (11.1), the best method of accomplishing this is through using iocage CLI. In future versions of FreeNAS, this step shouldn't change, as long as FreeNAS still uses iocage.
 ```
 iocage create --basejail --release=11.1-RELEASE --name=Organizr bpf=yes vnet=on dhcp=on boot=on
 ```
