@@ -8,7 +8,7 @@ We've got an auto installer script to get you up and running in a few mins.
 3. `cd /opt/OrganizrInstaller/ubuntu/oui`
 4. `sudo bash ou_installer.sh`
 
-![menu](https://i.imgur.com/r9lajzW.png)
+![menu](https://i.imgur.com/VSHasOs.png)
 
 5. Select option **4**, this will install all Organizr requirements (including Nginx & PHP). 
 It also creates the Nginx vhost config file for you. Once completed you can edit the Nginx vhost file as you please.
