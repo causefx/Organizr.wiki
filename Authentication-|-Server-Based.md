@@ -111,6 +111,19 @@ location ~ /auth-(.*) {
 }
 ```
 
+## Subdomain
+
+For subdomains, add this to the subdomain server block.  
+```
+location ~ ^/auth-(.*) {
+    ## Has to be local ip or local DNS name
+    proxy_pass https://web.home.lab/api/?v1/auth&group=$1;
+    proxy_pass_request_body off;
+    proxy_set_header Content-Length "";
+    
+}
+```
+
 ## How to include the authorization block in a reverse proxy on V2
 All you need to do is include one line per reverse proxy block as the very first line:
 `auth_request /auth-0;` Where **/auth-0** is the access level for admin.
