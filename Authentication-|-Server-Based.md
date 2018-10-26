@@ -151,8 +151,13 @@ Set anywhere in your NGINX config:
 ### V2
 `error_page 400 401 402 403 404 405 408 500 502 503 504  $scheme://$server_name/?error=$status;`
 
+With redirect
+
+`error_page 401 $scheme://$server_name/?error=$status&return=$request_uri;`
+`error_page 400 402 403 404 405 408 500 502 503 504  $scheme://$server_name/?error=$status;`
+
 ##### Docker
-You need to add this in your config to make error pages work. 
+You need to add this in your config to make error pages work. Dont recommended to make it domain-wide, adding it for certain locations (such as sonarr, radarr) does the trick.
 ```
 proxy_intercept_errors on;
 ```
