@@ -22,7 +22,7 @@ All guides reffering to `git clone https://github.com/causefx/Organizr`gives you
 [See Instructions](https://github.com/causefx/Organizr/wiki/Linux-Installation)
 
 ***
-### Docker and NAS Container Installation
+### Docker and NAS Container Installation (Docker, Synology, FreeNAS)
 [See Instructions](https://github.com/causefx/Organizr/wiki/NAS-and-Docker-Installation)
 
 ***
