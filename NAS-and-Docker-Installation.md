@@ -2,9 +2,9 @@
 
 ## Docker Container Images
 
-Its best if you are already a bit familiar with Docker, have it installed, etc.
-And, they have Organizr available in three flavors:
-[DockerHub](https://hub.docker.com/r/organizrtools/organizr-v2/)
+Its preferred if you are already a bit familiar with Docker, have it installed, etc.
+
+### [DockerHub](https://hub.docker.com/r/organizrtools/organizr-v2/)
 
 Currently in these variants:
 * x86-64 aka Desktop
