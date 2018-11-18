@@ -97,6 +97,7 @@ auth_request /auth-3;   #=Power User
 auth_request /auth-4;   #=User
 auth_request /auth-998; #=Logged In
 auth_request /auth-999; #=Guest
+auth_request off;       #=Bypass Organizr login requirement (i.e. for Ombi)
 ```
 
 **Docker**
