@@ -23,7 +23,7 @@ All guides reffering to `git clone https://github.com/causefx/Organizr`gives you
 
 ***
 ### Docker and NAS Container Installation
-[See Instructions](https://github.com/causefx/Organizr/wiki/NAS-Docker-Installation)
+[See Instructions](https://github.com/causefx/Organizr/wiki/NAS-and-Docker-Installation)
 
 ***
 ### Mac Installation 
