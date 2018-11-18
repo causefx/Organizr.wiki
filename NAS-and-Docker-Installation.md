@@ -1,7 +1,7 @@
 # **Table Of Contents**
 * [Docker](#installing-on-docker-systems)
-* [Synology]
-* [FreeNAS]
+* [Synology](#synology)
+* [FreeNAS](#freenas)
 
 # Installing on Docker systems
 
