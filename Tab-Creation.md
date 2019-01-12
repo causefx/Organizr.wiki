@@ -8,7 +8,9 @@ First, hit ``New Tab`` to begin creating your tabs.
 
 ``Name``: The Name of Your Tab
 
-``URL``: URL of The Tab's Location - Can be the URI after your URL: like ``/sonarr`` instead of ``example.com/sonarr``
+``URL``: URL for the service's location. For example,
+* When using relative paths or subdirectories: `/sonarr` (instead of `example.com/sonarr`)
+* When using subdomains: `https://sonarr.example.com/`
 
 ``Icon URL``: When you hit the button ``View Icons``, the page will extend downward, showing you the built-in icons. When you hover over one you can see the "url" of that icon:
 
