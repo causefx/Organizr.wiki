@@ -104,6 +104,13 @@ Install NSSM by following steps 1 & 2 from [here.](https://github.com/causefx/Or
 * extension=php_curl.dll
 * extension=php_sqlite3.dll
 
+Please note that if you are running PHP 7.2 or higher, look for the below lines and uncomment them instead:
+* extension_dir = "ext"
+* extension=openssl
+* extension=pdo_sqlite
+* extension=curl
+* extension=sqlite3
+
 Also, uncomment the following line and add "ext" to the end of it:
 * sqlite3.extension_dir =
 
