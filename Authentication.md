@@ -11,7 +11,7 @@
 ***
 ### Webserver Authentication 
 **Organizr** features webserver authentication through Nginx.  Fully customizable with multiple rules.
-[See Instructions](https://github.com/causefx/Organizr/wiki/Authentication-%7C-Server-Based)
+[See Instructions](https://github.com/causefx/Organizr/wiki/Authentication---Server-Based)
 
 ***
 ### Browser [Cookie] Authentication 
