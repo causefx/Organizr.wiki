@@ -1,4 +1,5 @@
 # Welcome to the Organizr wiki!
+The wiki is a work in progress. As it is currently in an unfinished state, some information may be unavailable or in a barebones condition.
 
 ## Requirements
 1. Webserver - Apache or Nginx
