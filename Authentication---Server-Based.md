@@ -178,3 +178,43 @@ Using Caddy and reauth you can accomplish the same using the following block:
     upstream url=https://<your_domain>/api/?v1/auth&group=<group_id>,cookies=true
   }
 ```
+
+# Traefik
+
+You can use Traefik's auth-forward feature to do the same.
+
+Example docker-compose.yml block for Organizr:
+```
+services:
+  organizr:
+    image: organizrtools/organizr-v2
+    environment:
+      - TZ
+      - PUID=${USER_UID}
+      - PGID=${USER_GID}
+    labels:
+      - "traefik.enable=true"
+      - "traefik.organizr.frontend.rule=Host: www.your_domain.com"
+      - "traefik.organizr.port=80"
+    depends_on:
+      - traefik
+```
+
+Example service that depends on user being authenticated to Organizr:
+```
+services:
+  nzbget:
+    image: linuxserver/nzbget
+    environment:
+      - TZ
+      - PUID=${USER_UID}
+      - PGID=${USER_GID}
+    labels:
+      - "traefik.enable=true"
+      - "traefik.frontend.rule=Host: nzbget.your_domain.com"
+      - "traefik.frontend.auth.forward.address=http://organizr/api/?v1/auth&group=1"
+      - "traefik.port=6789"
+    depends_on:
+      - traefik
+      - organizr
+```
