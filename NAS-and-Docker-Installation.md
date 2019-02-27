@@ -44,7 +44,7 @@ docker create \
 
 2. In "PHP settings" Tab activate the cache for PHP 7.0 
 
-3. Activate extension for: Openssl, pdo_sqlite, sqlite3, zip
+3. Activate extension for: curl, Openssl, pdo_sqlite, sqlite3, zip
 
 
 ### Step 3: Installing Organizr
