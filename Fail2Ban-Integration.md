@@ -42,7 +42,9 @@ ignoreregex =
     filter = organizr-auth
     logpath = /var/www/html/loginLog.json
 
-`logpath = /var/www/html/loginLog.json` = path to Organizr logs
+V1: `logpath = /var/www/html/loginLog.json` = path to Organizr logs
+V2: `logpath = /var/www/html/db/organizrLoginLog.json` = path to Organizr logs
+Docker: `/config/db/organizrLoginLog.json` = path to Organizr logs
 ***
 
 
