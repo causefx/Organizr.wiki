@@ -2,14 +2,15 @@
 The wiki is a work in progress. As it is currently in an unfinished state, some information may be unavailable or in a barebones condition.
 
 ## Requirements
-1. Webserver - Apache or Nginx
-2. PHP 5.6+
+1. Webserver - Nginx (or any other webserver that works with php)
+2. PHP 7.1.3 or later
    * PDO
-   * PDO_SQLITE
-   * SQLITE3 [For Chat]
-   * FOPEN
+   * PDO7-SQLITE
+   * PHP7-ZIP
+   * PHP7-SESSION
    * SimpleXML
-   * PHP-ZIP
    * OPENSSL
-   * MAIL [Used for resetting passwords]
+   * SQLITE3
    * CURL [For Plex & Emby Logins]
+   * PHP7-LDAP [For LDAP Logins]
+   * PHP7-XMLRPC [For rTorrent Homepage Item]
