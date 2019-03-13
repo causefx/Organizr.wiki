@@ -1,1 +1,1 @@
-<center><img src ="https://raw.githubusercontent.com/causefx/Organizr/master/images/organizr-logo-h-d.png" /></center>
+<center><img src ="https://raw.githubusercontent.com/causefx/Organizr/v2-master/plugins/images/organizr/logo-wide.png" /></center>
