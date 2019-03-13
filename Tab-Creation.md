@@ -20,7 +20,7 @@ When you click on an icon, it will send the text of the link to your clipboard, 
 
 ``Icon``: Font Awesome Icon
 
-``Default``: Checking this option will make this tab and its content, basically, be your "homepage". (SEE ALSO [Optional-Homepage](https://github.com/causefx/Organizr/wiki/Optional-Homepage))
+``Default``: Checking this option will make this tab and its content, basically, be your "homepage".
 
 ``Active``: Checking this option will activate the tab to appear on your page
 
