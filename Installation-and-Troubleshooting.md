@@ -10,20 +10,18 @@ All guides reffering to `git clone https://github.com/causefx/Organizr`gives you
 ***
 ### Windows Installation 
 
-[See Normal Instructions](https://github.com/causefx/Organizr/wiki/Windows-Installation:--Nginx-%7C-PHP-%7C-Organizr)
+[See Instructions](https://github.com/causefx/Organizr/wiki/Installation-Windows)
 
-[See Advanced Instructions](https://github.com/causefx/Organizr/wiki/Windows-Installation---Advanced)
-
-#### Caddy Installation for Windows
-[See Instructions](https://github.com/causefx/Organizr/wiki/Caddy-Installation)
+### Caddy Installation
+[See Instructions](https://github.com/causefx/Organizr/wiki/Installation---Caddy)
 
 ***
 ### Linux Installation  
-[See Instructions](https://github.com/causefx/Organizr/wiki/Linux-Installation)
+[See Instructions](https://github.com/causefx/Organizr/wiki/Installation---Linux)
 
 ***
 ### Docker and NAS Container Installation (Docker, Synology, FreeNAS)
-[See Instructions](https://github.com/causefx/Organizr/wiki/NAS-and-Docker-Installation)
+[See Instructions](https://github.com/causefx/Organizr/wiki/Installation---NAS-and-Docker)
 
 ***
 ### Mac Installation 
