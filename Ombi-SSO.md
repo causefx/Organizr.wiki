@@ -1,3 +1,5 @@
+> This page is out-dated, additions and improvements are being done on [docs.organizr.app](https://docs.organizr.app/books/setup-features/page/sso#bkmrk-ombi)
+
 ## **Part 1: Nginx setup**
 Use the following Nginx config for Ombi, replace 'OmbiIP' and don't tweak anything else:
 
