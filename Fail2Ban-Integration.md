@@ -1,3 +1,6 @@
+> While this page is still correct, additions and improvements are being done on [docs.organizr.app](https://docs.organizr.app/books/setup-features/page/fail2ban-integration)
+
+
 # Fail2Ban Config for Organizr on Ubuntu 16.04
 ### Thank you elmerfdz for the write up.
 
