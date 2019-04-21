@@ -1,3 +1,5 @@
+> This page is out-dated, additions and improvements are being done on [docs.organizr.app](https://docs.organizr.app/books/setup-features/page/sso#bkmrk-plex)
+
 **Note:** Plex SSO doesn't work on a subdomain i.e. plex.domain.com, you would need to setup Plex as a sub-directory on Nginx i.e. domain.com/plex. To do that, use the following Nginx config for plex, replace 'PlexIP' and don't tweak anything else:
 
 ## **Part 1: Nginx setup**
