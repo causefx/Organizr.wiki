@@ -1,3 +1,5 @@
+> While this page is still correct, additions and improvements are being done on [docs.organizr.app](https://docs.organizr.app/books/setup-features/page/serverauth)
+
 # NGINX
 This guide assumes that you have Organizr already running under NGINX.
 
