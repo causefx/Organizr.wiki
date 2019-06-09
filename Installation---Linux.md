@@ -45,7 +45,7 @@ It also creates the Nginx vhost config file for you. Once completed you can edit
 4. Open your Web Browser to the location where you placed the file e.g. `http://localhost/Organizr`
 
 ## Install Optional Components
-Add the PHP repo by using `sudo apt-add-repository ppa:ondrej/php
+Add the PHP repo by using `sudo apt-add-repository ppa:ondrej/php`
 1. Run `sudo apt-get install php7.0-zip`
 2. Run `sudo apt-get install php7.0-xml`
 
