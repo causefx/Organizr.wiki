@@ -1,14 +1,20 @@
-# Auto Installer
-1. Clone\Download the OWI folder from: https://github.com/elmerfdz/OrganizrInstaller
-2. Extract the zip file to your **desktop**.
-3. Navigate to \OrganizrInstaller\windows\owi. **OR** Navigate to \OrganizrInstaller\windows\o2wi.  (Organizr v2 Recommend)
-4. Right-click on 'owi_installer.bat' and click on '**Run as administrator**'
+# Auto Installer - OWI
 
-**Note 1**: Installer will ask you for the Nginx install location, type in the full path as per the e.g. **c:\nginx**
+![menu](https://i.imgur.com/a6qWJ7P.png)
 
-**Note 2**: You can use any drive for your nginx install but the script requires that you install it on the root directory as per the above example.
+### How do I run it?
 
-**Note 3**: The installer will ask you to provide the password of the current user during installation, the nginx service requires that you run it under a user account instead of the 'Local System' account, if you don't then you won't be able to save and reload your Nginx config.
+1. Clone/Download the repo and extract the zip file to your **Desktop**. [Link](https://github.com/elmerfdz/OrganizrInstaller)
+2. Navigate to \OrganizrInstaller\windows\owi . 
+3. Right-click on 'owi_installer.bat' and click on 'Run as administrator'
+4. Installer will ask you for the nginx install location, type in the full path as per the e.g. c:\nginx
+
+**Note**: 
+1. Installer will ask you for the Nginx install location, type in the full path as per the e.g. **c:\nginx**
+
+2. You can use any drive for your nginx install but the script requires that you install it on the root directory as per the above example.
+
+3. The installer will ask you to provide the password of the current user during installation, the nginx service requires that you run it under a user account instead of the 'Local System' account, if you don't then you won't be able to save and reload your Nginx config.
 
 ### What does it do?
 - Downloads Nginx, PHP, NSSM and Visual C++ Redistributable
@@ -16,6 +22,16 @@
 - Downloads Organizr
 - Configures PHP as per Org requirements
 - Adds in a working Nginx conf file with PHP block enabled
+
+**Optional**
+
+- Generate SSL certificates (Let's Encrypt) for your domain.
+
+### Requirements
+- Latest version of PowerShell, if you're on Windows 7/Win Server 2008 [download](https://www.microsoft.com/en-us/download/details.aspx?id=54616)
+- Windows 10 recommended over Windows 7 but it should work on Windows 7 if you have the latest version of PowerShell.
+- The user account running the installer should have admin privileges. 
+- The user account running the installer must have a password set.
 
 ### Tested on?
 - Windows 10 Pro (Fall creators update)
