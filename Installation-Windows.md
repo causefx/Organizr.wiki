@@ -34,7 +34,7 @@
 - The user account running the installer must have a password set.
 
 ### Tested on?
-- Windows 10 Pro (Fall creators update)
+- Windows 10 Pro (Build: 1903)
 - Windows Server 2012 R2
 
 ### OS Architecture
