@@ -1,6 +1,6 @@
 # Auto Installer - OWI
 
-![menu](https://i.imgur.com/a6qWJ7P.png)
+![menu](https://i.imgur.com/TLaN3Rl.png)
 
 ### How do I run it?
 
